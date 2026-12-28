@@ -6,6 +6,8 @@
 </div>  
 
 ![The Last Horizon](./assets/last-horizon.gif)
+
+![The Last Horizon — Profile](./assets/last-horizon-profile.gif)
 <br/>   
 
 <br/>  
